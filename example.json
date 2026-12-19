@@ -1,0 +1,15 @@
+{
+  "title": "Morning Light",
+  "title_seconds": 2.5,
+  "resolution": {"width": 1280, "height": 720},
+  "fps": 30,
+  "duration_seconds": 10,
+  "scenes": [
+    {"scene_id": "01", "image": "first.jpg", "start": 0, "end": 5, "zoom": 1.08, "focus": [0.4, 0.6], "hold": 0.5},
+    {"scene_id": "02", "image": "second.jpg", "start": 5, "end": 10, "zoom": 1.04, "hold": 1}
+  ],
+  "credits": [
+    {"role": "Original story", "name": "Author name", "lines": ["Work title", "Source and illustration credits"], "seconds": 5},
+    {"role": "Video production", "name": "Producer name", "lines": ["Editing and narration credits"], "seconds": 5}
+  ]
+}

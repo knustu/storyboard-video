@@ -1,0 +1,12 @@
+# Keep local inputs, generated files, model weights and credentials out by default.
+*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/render.py
+!/motion.py
+!/storyboard.py
+!/score.py
+!/narrate.py
+!/test_render.py
+!/example.json
